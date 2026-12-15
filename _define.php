@@ -21,7 +21,7 @@ $this->registerModule(
     'My blog numbers',
     'Show some figures of your blog',
     'Jean-Christian Denis, Pierre Van Glabeke',
-    '2026.11.15.1',
+    '2026.12.15',
     [
         'requires'    => [['core', '2.39']],
         'permissions' => 'My',

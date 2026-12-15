@@ -1,3 +1,7 @@
+myBlogNumbers 2026.12.15
+===========================================================
+* [fix] Valid version number (1 to 3 numbers) for the Dotclear repository
+
 myBlogNumbers 2026.11.15.1 - 2026.11.15
 ===========================================================
 * [docs] Add a user guide in French, with screenshots
