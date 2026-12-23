@@ -1,3 +1,8 @@
+myBlogNumbers 2026.12.23
+===========================================================
+* [fix] Count only tags of published entries (#2)
+* [refactor] Apply Rector suggestions
+
 myBlogNumbers 2026.12.15
 ===========================================================
 * [fix] Valid version number (1 to 3 numbers) for the Dotclear repository
