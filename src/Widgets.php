@@ -220,7 +220,10 @@ class Widgets
                 'FROM ' . App::db()->con()->prefix() . App::meta()::META_TABLE_NAME . ' M ' .
                 'LEFT JOIN ' . App::db()->con()->prefix() . 'post P ON P.post_id=M.post_id ' .
                 "WHERE M.meta_type='tag' " .
-                "AND P.blog_id='" . App::db()->con()->escapeStr(App::blog()->id()) . "'"
+                "AND P.blog_id='" . App::db()->con()->escapeStr(App::blog()->id()) . "' " .
+                "AND P.post_type='post' " .
+                'AND P.post_status=' . App::status()->post()::PUBLISHED . ' ' .
+                'AND P.post_password IS NULL'
             )->f(0);
             $count = is_numeric($count) ? (int) $count : 0;
 

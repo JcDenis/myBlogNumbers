@@ -44,5 +44,5 @@ Le texte est adapté au nombre : « aucun rétrolien », « un auteur », « 6 b
 
 ## Bon à savoir
 
-* Le nombre de mots-clés est le nombre de mots-clés différents utilisés sur les billets du blog : un mot-clé utilisé sur deux billets compte pour un.
+* Le nombre de mots-clés est le nombre de mots-clés différents utilisés sur les billets publiés du blog (ni les brouillons, ni les billets programmés ou protégés par un mot de passe, ni les pages) : un mot-clé utilisé sur deux billets compte pour un.
 * Si le libellé d'un chiffre est vide, seul le chiffre est affiché. Si le titre du gadget est vide, aucun titre n'est affiché.
