@@ -145,8 +145,8 @@ class Widgets
         ) {
             return '';
         }
-
-        $content = $addons = '';
+        $content = '';
+        $addons = '';
         $s_line  = '<li>%s%s</li>';
 
         # Entry
@@ -168,7 +168,7 @@ class Widgets
 
             $count = App::blog()->getCategories([])->count();
 
-            $text = $count == 0 ?
+            $text = $count === 0 ?
                 sprintf(__('no categories'), $count) :
                 sprintf(__('one category', '%s categories', $count), $count);
 
@@ -227,7 +227,7 @@ class Widgets
             )->f(0);
             $count = is_numeric($count) ? (int) $count : 0;
 
-            $text = $count == 0 ?
+            $text = $count === 0 ?
                 sprintf(__('no tags'), $count) :
                 sprintf(__('one tag', '%s tags', $count), $count);
 
@@ -240,7 +240,7 @@ class Widgets
 
             $count = App::blog()->getPostsUsers('post')->count();
 
-            $text = $count == 0 ?
+            $text = $count === 0 ?
                 sprintf(__('no author'), $count) :
                 sprintf(__('one author', '%s authors', $count), $count);
 
